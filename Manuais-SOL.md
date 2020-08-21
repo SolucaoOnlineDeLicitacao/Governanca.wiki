@@ -1,4 +1,4 @@
-# Manuais de Uso da Aplicação | Manual de Uso de la Aplicación | Application Use Manual
+# Manuais de Uso da Aplicação | Manuales de Uso de la Aplicación | Application Use Manual
 ## Administrador/Administrador/Administrator
 - [Manual - Administrador [PT]](https://www.sol-app.net/s/PTManual-Administrador.pdf)
 - [Manual - Administrador [ES]](https://www.sol-app.net/s/ESManual-Administrador.pdf) 
@@ -16,7 +16,7 @@
 - [Manual - Proveedor [ES]](https://www.sol-app.net/s/ESManual-Proveedor.pdf)
 - [Manual - Vendor [EN]](https://www.sol-app.net/s/ENManual-Vendor.pdf)
 
-# Manuais Técnicos | Manuais Técnicos | Technical Manuals
+# Manuais Técnicos | Manuales Técnicos | Technical Manuals
 
 ### Ruby on Rails
 - [Manual Técnico - Ruby on Rails [PT]](https://www.sol-app.net/s/PTManual-tecnico-Ruby-on-Rails.pdf)
