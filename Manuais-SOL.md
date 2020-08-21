@@ -1,4 +1,4 @@
-# Manuais de Uso da Aplicação | Manuales de Uso de la Aplicación | Application Use Manual
+# Manuais de Uso da Aplicação | Manuales de Uso de la Aplicación | Application Use Manuals
 ## Administrador/Administrador/Administrator
 - [Manual - Administrador [PT]](https://www.sol-app.net/s/PTManual-Administrador.pdf)
 - [Manual - Administrador [ES]](https://www.sol-app.net/s/ESManual-Administrador.pdf) 
