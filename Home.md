@@ -1,1 +1,1 @@
-Welcome to the Governanca wiki!
+[Manuais do SOL](https://github.com/SolucaoOnlineDeLicitacao/Governanca/wiki/Manuais-SOL)
