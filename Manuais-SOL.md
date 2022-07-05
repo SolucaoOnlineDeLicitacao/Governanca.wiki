@@ -40,7 +40,7 @@
 - [Manuel d'Implémentation - Serveur de l'Application  [FR]](https://www.sol-app.net/s/FR-Manuel-dImplementation-du-Serveur-de-lApplication.pdf)
 
 ### Servidor do Banco de Dados | Servidor de Banco de Datos | Database Server
-- [Manual Implementação - Servidor da Aplicação [PT]](https://www.sol-app.net/s/PTManual-de-Implementacao-do-Servidor-de-Banco-de-Dados.pdf)
+- [Manual Implementação - Servidor de Banco de Dados [PT]](https://www.sol-app.net/s/PTManual-de-Implementacao-do-Servidor-de-Banco-de-Dados.pdf)
 - [Manual de Implementación - Servidor de Banco de Datos [ES]](https://www.sol-app.net/s/ESImplementacion-del-Servidor-de-Banco-de-Datos.pdf)
 - [Implementation Manual - Database Server [EN]](https://www.sol-app.net/s/ENDatabase-Server-Implementation.pdf)
 - [Manuel d'Implémentation - Serveur de la Base de Données [FR]](https://www.sol-app.net/s/FR-Manuel-dImplementation-du-Serveur-de-la-Base-deDonnees.pdf)
